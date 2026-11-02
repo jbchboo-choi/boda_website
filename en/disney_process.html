@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>Disneyplus_process</title>
+        <link href="../css/reset.css" rel="stylesheet" type="text/css"/>
+        <link href="../css/style_disney_process.css" rel="stylesheet" type="text/css"/>
+        <link href="js/top.js" rel="stylesheet" type="text/js"/>
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.3/jquery.min.js"></script>
+        <style>
+            @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@100;300;400;500;700;900&display=swap');
+        </style>
+        <link href="../css/language-switcher.css?v=20261102-lang1" rel="stylesheet" type="text/css">
+</head> 
+    <body>
+        <div id="wrap">        
+            <div id="margin">      
+                <section class="main">
+                    <div class="main01"></div>
+                    <div class="main02"></div>
+                </section>
+
+                <section class="con01">
+                    <div class="overview">
+                        <div class="overview01"></div>
+                        <div class="overview02"></div>
+                    </div>
+                    <div class="concept">
+                        <div class="concept01"></div>
+                    </div>
+                </section>
+
+                <section class="con02">
+                    <div class="text"></div>   
+                    <div class="color">
+                        <div class="color01"></div>  
+                        <div class="color02"></div>  
+                    </div>   
+                </section>
+
+                <section class="con03">
+                    <div class="icon">
+                        <div class="icon01"></div>
+                        <div class="icon02"></div>
+                    </div>   
+                    <div class="typo">
+                        <div class="typo01"></div>
+                        <div class="typo02"></div>
+                    </div>   
+                </section>
+ 
+                <section class="con04">
+                    <div class="retouch">
+                        <div class="retouch01"></div>
+                        <div class="retouch02">
+                            <div class="retouch03"></div>
+                            <div class="retouch04"></div>
+                        </div>
+                    </div>      
+                </section>
+
+                <section class="con05">
+                    <div class="pages">
+                        <div class="mainpage">
+                            <div class="mainpage_title"></div>
+                            <div class="mainpage_cont">
+                                <div class="mainpage_img"></div>
+                                <div class="mainpage_text">
+                                    <div class="mainpage_text01"></div>
+                                    <div class="mainpage_text02"></div>
+                                    <div class="mainpage_text03"></div>
+                                    <div class="mainpage_text04"></div>
+                                    <div class="mainpage_text05"></div>
+                                    <div class="mainpage_text06"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="subpage">
+                            <div class="subpage_title"></div>
+                            <div class="subpage_cont">
+                                <div class="subpage_img01">
+                                    <div class="subpage01"></div>
+                                    <div class="subpage02"></div>
+                                    <div class="subpage03"></div>
+                                </div>
+                                <div class="subpage_img02">
+                                    <div class="subpage04"></div>
+                                    <div class="subpage05"></div>
+                                    <div class="subpage06"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>   
+                </section>
+
+                <section class="con06">
+                    <div class="publish">
+                        <div class="publish01"></div>
+                        <div class="publish02"></div>
+                        <div class="publish03"></div>
+                    </div>
+                    <div class="process"></div>
+                </section>
+
+                <section class="con07">
+                    <div class="epilogue">
+                        <h2>Epilogue</h2>
+                        <div class="epilogue-copy">
+                            <h3>기획부터 구현까지, 디자인의 완성도를 높이다.</h3>
+                            <p>디즈니 플러스 웹사이트 리뉴얼을 기획부터 디자인, 코딩까지 직접 진행하며 웹사이트의 전반적인 완성도를 높이는 데 집중했습니다. 시각적 완성도뿐 아니라 사용자의 콘텐츠 탐색 흐름을 고려해 레이아웃을 구성하고, 컬러 시스템과 아이콘을 직접 설계하여 디자인의 일관성을 확보했습니다. 또한 그리드 시스템과 디자인 가이드를 적용해 세부 요소까지 체계적으로 구성하고, 기획 의도를 실제 웹사이트로 구현하는 역량을 발휘했습니다.</p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+            
+            <div class="topBtn"><span><img src="../images/disney/topbutton.png"></span></div>
+
+
+
+             <!--탑버튼 !-->
+             <script>
+                $(function() {
+                  $(window).scroll(function() { 
+                    if ($(this).scrollTop() > 200) { 
+                      $('.topBtn').fadeIn(); } 
+                    else { $('.topBtn').fadeOut(); }
+                  }); 
+                  $(".topBtn").click(function() { 
+                     $('html, body').animate({ scrollTop : 0  }, 300); 
+                    return false; });
+                });
+            </script>
+
+
+        </div>
+        
+        <script src="../js/language-switcher.js?v=20261102-lang1"></script>
+    <script src="../js/english-content.js?v=20261102-en7"></script>
+</body>
+ 
+</html>
+
+ 
